@@ -1,0 +1,16 @@
+package com.asd.spring.boot.Product_Management.entity;
+
+import com.asd.spring.boot.Product_Management.RoleType;
+import jakarta.persistence.Entity;
+import lombok.Getter;
+import lombok.Setter;
+
+@Getter
+@Setter
+@Entity
+public class Administrator extends User {
+
+    private RoleType setRole(){
+        return RoleType.ADMINISTRATEUR;
+    }
+}
